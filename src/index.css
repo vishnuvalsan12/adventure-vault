@@ -1,0 +1,29 @@
+:root {
+  --royal-blue: #023e8a;
+  --sky-blue: #00b4d8;
+  --deep-bg: #03045e;
+}
+
+body {
+  margin: 0;
+  /* Dark solid base to prevent banding */
+  background-color: #010214; 
+  /* Single, very soft glow in the center-top */
+  background-image: radial-gradient(
+    circle at 50% -20%, 
+    rgba(0, 180, 216, 0.15) 0%, 
+    rgba(3, 4, 94, 0) 70%
+  );
+  background-attachment: fixed;
+  color: white;
+  font-family: 'Inter', sans-serif;
+  min-height: 100vh;
+}
+
+/* Custom Scrollbar - Minimalist style */
+::-webkit-scrollbar { width: 5px; }
+::-webkit-scrollbar-track { background: transparent; }
+::-webkit-scrollbar-thumb { 
+  background: rgba(0, 180, 216, 0.3); 
+  border-radius: 10px; 
+}
